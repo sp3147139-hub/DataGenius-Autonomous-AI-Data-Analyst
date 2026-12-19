@@ -1,0 +1,6 @@
+{
+  "name": "DataGenius – Autonomous AI Data Analyst",
+  "description": "Upload CSV or Excel files to autonomously clean, analyze, visualize, query, and generate executive insight reports with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
