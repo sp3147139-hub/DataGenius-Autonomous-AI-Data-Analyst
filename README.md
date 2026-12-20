@@ -70,7 +70,7 @@ npm run dev
 📑 Multi-sheet Excel · 📈 Forecasting · 🗄️ SQL connection · 🎙️ Voice questions
 
 ---
-🔗 **Live Demo:** [https://datagenius-autonomous-ai-data-analyst-1.onrender.com](https://datagenius-autonomous-ai-data-analyst-1.onrender.com)
+🔗 **Live Demo:** [https://datagenius-autonomous-ai-data-analyst-2.onrender.com/](https://datagenius-autonomous-ai-data-analyst-2.onrender.com/)
 
 ## 👨‍💻 Author
 
